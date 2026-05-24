@@ -1,0 +1,319 @@
+/* ============================================================================
+   keeper-ui · the design system from keys-keeper
+   The thing this site documents — drop this file in and you have the tokens
+   + components. Dark-mode-first, terminal-dense, JetBrains-Mono-accented.
+
+   Source of truth: keys-keeper-skill/src/keys_keeper/static/app.css
+   Token values are kept identical for backward-compat.
+   ============================================================================ */
+
+/* ---------- TOKENS ---------- */
+:root {
+  /* dark theme defaults (locked default theme: dark) */
+  --bg: #0a0b0c;
+  --bg-elevated: #0e1011;
+  --surface: #131517;
+  --surface-2: #181b1e;
+  --surface-hover: #1f2327;
+  --border: #24282d;
+  --border-subtle: #1c1f23;
+  --border-strong: #2f343a;
+  --text: #e8e9eb;
+  --text-2: #a3a8af;
+  --text-3: #6c7178;
+  --text-4: #44484e;
+
+  /* accent — locked default: rust */
+  --accent: #d97550;
+  --accent-soft: rgba(217, 117, 80, 0.12);
+  --accent-line: rgba(217, 117, 80, 0.35);
+
+  /* semantic */
+  --success: #6fb37a;
+  --success-soft: rgba(111, 179, 122, 0.12);
+  --danger: #d96565;
+  --danger-soft: rgba(217, 101, 101, 0.12);
+  --warning: #d9a850;
+  --info: #6695d9;
+  --info-soft: rgba(102, 149, 217, 0.12);
+
+  /* categorical palette — 5 distinct hues for any type/tag system.
+     keys-keeper maps these to api/ssh/server/domain/note (illustrative). */
+  --type-api: #d9a850;
+  --type-ssh: #6fb37a;
+  --type-server: #6695d9;
+  --type-domain: #b773d9;
+  --type-note: #8d92a0;
+
+  /* elevation */
+  --shadow-md: 0 1px 2px rgba(0,0,0,0.4), 0 4px 12px rgba(0,0,0,0.3);
+  --shadow-lg: 0 4px 8px rgba(0,0,0,0.5), 0 16px 32px rgba(0,0,0,0.4);
+
+  /* radii */
+  --radius-sm: 3px;
+  --radius: 5px;
+  --radius-md: 8px;
+  --radius-lg: 11px;
+  --radius-pill: 999px;
+
+  /* spacing + density — locked default density: comfortable */
+  --row-pad-y-compact: 6px;
+  --row-pad-y-comfortable: 10px;
+  --row-pad-y-spacious: 14px;
+  --space-pad-compact: 4px;
+  --space-pad-comfortable: 8px;
+  --space-pad-spacious: 12px;
+  --dm: 1; /* density multiplier */
+
+  /* fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+
+/* accent variants (live toggle; rust is default) */
+:root[data-accent="teal"] {
+  --accent: #44a8a0;
+  --accent-soft: rgba(68, 168, 160, 0.12);
+  --accent-line: rgba(68, 168, 160, 0.35);
+}
+:root[data-accent="gold"] {
+  --accent: #d9a850;
+  --accent-soft: rgba(217, 168, 80, 0.12);
+  --accent-line: rgba(217, 168, 80, 0.35);
+}
+
+/* light theme (live toggle; dark is default) */
+:root[data-theme="light"] {
+  --bg: #fafaf9;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f4f4f3;
+  --surface-hover: #ececea;
+  --border: #d8d8d6;
+  --border-subtle: #e8e8e6;
+  --border-strong: #b8b8b6;
+  --text: #161718;
+  --text-2: #555960;
+  --text-3: #808488;
+  --text-4: #b0b3b8;
+  --accent-soft: rgba(217, 117, 80, 0.10);
+  --shadow-md: 0 1px 2px rgba(0,0,0,0.06), 0 4px 12px rgba(0,0,0,0.06);
+  --shadow-lg: 0 4px 8px rgba(0,0,0,0.08), 0 16px 32px rgba(0,0,0,0.08);
+}
+:root[data-theme="light"][data-accent="teal"] { --accent-soft: rgba(68,168,160,0.10); }
+:root[data-theme="light"][data-accent="gold"] { --accent-soft: rgba(217,168,80,0.10); }
+
+/* density multiplier */
+:root[data-density="compact"]    { --dm: 0.72; }
+:root[data-density="comfortable"] { --dm: 1; }
+:root[data-density="spacious"]    { --dm: 1.5; }
+
+/* ---------- BASE ---------- */
+* { box-sizing: border-box; }
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "ss01", "cv11";
+}
+.mono {
+  font-family: var(--font-mono);
+  font-feature-settings: "ss01", "cv02", "cv11";
+  letter-spacing: -0.01em;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+  padding: 7px 13px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: var(--radius);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: background 80ms ease, filter 80ms ease;
+  text-decoration: none;
+}
+.btn:hover { background: var(--surface-hover); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
+.btn-primary:hover { filter: brightness(1.07); background: var(--accent); }
+.btn-ghost { background: transparent; border-color: transparent; color: var(--text-2); }
+.btn-ghost:hover { background: var(--surface-2); color: var(--text); }
+.btn-danger { border-color: var(--danger); color: var(--danger); background: transparent; }
+.btn-danger:hover { background: var(--danger-soft); }
+.btn-sm { padding: 4px 10px; font-size: 12.5px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; }
+
+/* ---------- INPUT / SEARCH ---------- */
+.search-input {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--text);
+}
+.search-input:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.search-input .magnifier { color: var(--text-3); }
+.search-input input { flex: 1; background: transparent; border: none; outline: none; color: inherit; font: inherit; }
+.text-input {
+  width: 100%;
+  padding: 7px 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  outline: none;
+}
+.text-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+/* ---------- BADGE / TAG-CHIP ---------- */
+.badge {
+  padding: 2px 9px;
+  border-radius: var(--radius-lg);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.badge-success { background: var(--success-soft); color: var(--success); }
+.badge-danger  { background: var(--danger-soft); color: var(--danger); }
+.badge-info    { background: var(--info-soft); color: var(--info); }
+.badge-muted   { background: var(--surface-2); color: var(--text-3); }
+
+.tag-chip {
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  font-size: 12.5px;
+  color: var(--text-2);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  background: var(--surface);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.tag-chip:hover { background: var(--surface-hover); }
+.tag-chip.active { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.tag-chip .x { color: var(--text-4); margin-left: 2px; }
+
+/* ---------- KBD ---------- */
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-3);
+}
+
+/* ---------- TYPE-TABS ---------- */
+.type-tabs { display: flex; gap: 0; border-bottom: 1px solid var(--border); }
+.type-tab {
+  padding: 10px 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-3);
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: -1px;
+}
+.type-tab:hover { color: var(--text-2); }
+.type-tab.active { color: var(--text); border-bottom-color: var(--accent); }
+.type-tab .icon { width: 7px; height: 7px; border-radius: 50%; background: var(--text-3); }
+.type-tab .count { font-size: 10px; color: var(--text-4); background: var(--surface-2); padding: 1px 5px; border-radius: 8px; }
+
+/* ---------- DENSE ENTRY-ROW ---------- */
+.entry-row {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) 100px auto;
+  align-items: center;
+  gap: 14px;
+  padding: calc(var(--row-pad-y-comfortable) * var(--dm)) 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  cursor: pointer;
+  transition: background 60ms ease;
+}
+.entry-row:hover { background: var(--surface); }
+.entry-row .type-icon {
+  width: 22px; height: 22px;
+  border-radius: var(--radius);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--bg);
+  letter-spacing: -0.04em;
+}
+.entry-row .name {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.entry-row .meta-line { font-family: var(--font-mono); font-size: 12px; color: var(--text-3); }
+.entry-row .last-access { font-family: var(--font-mono); font-size: 12px; color: var(--text-4); text-align: right; white-space: nowrap; }
+
+/* categorical color helpers */
+.c-api    { background: var(--type-api); }
+.c-ssh    { background: var(--type-ssh); }
+.c-server { background: var(--type-server); }
+.c-domain { background: var(--type-domain); }
+.c-note   { background: var(--type-note); }
+
+/* ---------- CMD-K TRIGGER ---------- */
+.cmdk-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 10px 6px 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-3);
+  font-size: 13px;
+  cursor: pointer;
+}
+.cmdk-trigger:hover { border-color: var(--border); }
+
+/* ---------- MODAL ---------- */
+.modal {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.modal-header { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; }
+.modal-title { font-family: var(--font-mono); font-size: 13px; font-weight: 600; }
+.modal-body { padding: 16px 18px; font-size: 13px; color: var(--text-2); line-height: 1.55; }
+.modal-footer { padding: 12px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; background: var(--surface); }

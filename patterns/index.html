@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="rust" data-density="comfortable">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Patterns · keeper-ui</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/keeper-ui.css" />
+<link rel="stylesheet" href="/assets/docs.css" />
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('keeper-ui-prefs'))||{},d=document.documentElement;d.setAttribute('data-theme',p.theme||'dark');d.setAttribute('data-accent',p.accent||'rust');d.setAttribute('data-density',p.density||'comfortable');}catch(e){}})();</script>
+</head>
+<body>
+<div class="doc-app">
+  <header class="doc-topbar">
+    <button class="doc-burger" aria-label="Open navigation">☰</button>
+    <a class="doc-brand" href="/index.html"><span class="doc-glyph">K</span>keeper-ui<span class="ver">v0.4</span></a>
+    <div class="doc-spacer"></div>
+    <div class="doc-switch">
+      <div class="doc-seg" role="group" aria-label="Theme">
+        <button data-set-theme="dark" aria-pressed="true">Dark</button>
+        <button data-set-theme="light" aria-pressed="false">Light</button>
+      </div>
+      <div class="doc-accent-dots" role="group" aria-label="Accent variant">
+        <button data-set-accent="rust" style="background:#d97550" aria-pressed="true" aria-label="Rust"></button>
+        <button data-set-accent="teal" style="background:#44a8a0" aria-pressed="false" aria-label="Teal"></button>
+        <button data-set-accent="gold" style="background:#d9a850" aria-pressed="false" aria-label="Gold"></button>
+      </div>
+      <div class="doc-seg doc-density-seg" role="group" aria-label="Density">
+        <button data-set-density="compact" aria-pressed="false">Compact</button>
+        <button data-set-density="comfortable" aria-pressed="true">Comfort</button>
+        <button data-set-density="spacious" aria-pressed="false">Spacious</button>
+      </div>
+    </div>
+    <a class="doc-gh" href="https://github.com/kyzdes/keeper-ui" aria-label="GitHub repository">↗</a>
+  </header>
+  <div class="doc-body">
+    <nav class="doc-rail" aria-label="Documentation">
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Start</div>
+        <a class="doc-nav-item" href="/index.html"><span class="nd"></span>Overview</a>
+        <a class="doc-nav-item" href="/get-started.html"><span class="nd"></span>Get started</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Foundations</div>
+        <a class="doc-nav-item" href="/foundations/colors.html"><span class="nd"></span>Colors</a>
+        <a class="doc-nav-item" href="/foundations/typography.html"><span class="nd"></span>Typography</a>
+        <a class="doc-nav-item" href="/foundations/spacing.html"><span class="nd"></span>Spacing &amp; Density</a>
+        <a class="doc-nav-item" href="/foundations/elevation.html"><span class="nd"></span>Elevation &amp; Radii</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Components</div>
+        <a class="doc-nav-item" href="/components/index.html"><span class="nd"></span>Gallery</a>
+        <a class="doc-nav-item" href="/components/button.html"><span class="nd"></span>Button</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Compose</div>
+        <a class="doc-nav-item active" href="/patterns/index.html"><span class="nd"></span>Patterns</a>
+        <a class="doc-nav-item" href="/recipes/index.html"><span class="nd"></span>Recipes</a>
+      </div>
+    </nav>
+    <main class="doc-main">
+      <div class="doc-content wide">
+        <div class="doc-eyebrow">Compose</div>
+        <h1 class="doc-h1">Patterns</h1>
+        <p class="doc-lead">Multi-component compositions that solve recurring layout problems. Each pattern shows real components assembled as they appear in production — copy the markup and adapt to your data model.</p>
+
+        <!-- §1 Dense list view -->
+        <div class="doc-pattern">
+          <div class="ph">
+            <span class="pn">Dense list view</span>
+            <button class="btn btn-ghost btn-sm" data-copy="<!-- entry-row pattern --><div class=&quot;entry-row&quot;><span class=&quot;type-icon c-api&quot;>AK</span><span class=&quot;name&quot;>AWS prod</span><span class=&quot;meta-line&quot;>api</span><span class=&quot;last-access&quot;>2d ago</span></div>">Copy markup</button>
+          </div>
+          <div class="why">Maximum signal per scroll-screen — the keeper-ui density ethos. Four columns: type badge, name, category label, recency. Hover background reinforces clickability without decorative chrome.</div>
+          <div class="pbody flush">
+            <div class="entry-row">
+              <span class="type-icon c-api">AK</span>
+              <span class="name">AWS prod</span>
+              <span class="meta-line">api</span>
+              <span class="last-access">2d ago</span>
+            </div>
+            <div class="entry-row">
+              <span class="type-icon c-ssh">SK</span>
+              <span class="name">deploy@vps</span>
+              <span class="meta-line">ssh</span>
+              <span class="last-access">5h ago</span>
+            </div>
+            <div class="entry-row">
+              <span class="type-icon c-server">SV</span>
+              <span class="name">db-primary</span>
+              <span class="meta-line">server</span>
+              <span class="last-access">1w ago</span>
+            </div>
+            <div class="entry-row">
+              <span class="type-icon c-domain">DN</span>
+              <span class="name">moone.dev</span>
+              <span class="meta-line">domain</span>
+              <span class="last-access">3d ago</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- §2 Type-grouped sections -->
+        <div class="doc-pattern">
+          <div class="ph">
+            <span class="pn">Type-grouped sections</span>
+            <button class="btn btn-ghost btn-sm" data-copy="<!-- type-tabs pattern --><div class=&quot;type-tabs&quot;><div class=&quot;type-tab active&quot;><span class=&quot;icon&quot;></span>all<span class=&quot;count&quot;>12</span></div><div class=&quot;type-tab&quot;><span class=&quot;icon&quot;></span>api<span class=&quot;count&quot;>7</span></div><div class=&quot;type-tab&quot;><span class=&quot;icon&quot;></span>ssh<span class=&quot;count&quot;>5</span></div></div>">Copy markup</button>
+          </div>
+          <div class="why">Scan by category fast. Tab strip filters the list in-place so the user never leaves the view; the count badge communicates inventory at a glance.</div>
+          <div class="pbody">
+            <div class="type-tabs">
+              <div class="type-tab active"><span class="icon"></span>all<span class="count">12</span></div>
+              <div class="type-tab"><span class="icon"></span>api<span class="count">7</span></div>
+              <div class="type-tab"><span class="icon"></span>ssh<span class="count">5</span></div>
+            </div>
+            <div class="entry-row">
+              <span class="type-icon c-api">AK</span>
+              <span class="name">AWS prod</span>
+              <span class="meta-line">api</span>
+              <span class="last-access">2d ago</span>
+            </div>
+            <div class="entry-row">
+              <span class="type-icon c-ssh">SK</span>
+              <span class="name">deploy@vps</span>
+              <span class="meta-line">ssh</span>
+              <span class="last-access">5h ago</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- §3 Tag-rail filter -->
+        <div class="doc-pattern">
+          <div class="ph">
+            <span class="pn">Tag-rail filter</span>
+            <button class="btn btn-ghost btn-sm" data-copy="<!-- tag-chip pattern --><span class=&quot;tag-chip active&quot;>prod <span class=&quot;x&quot;>×</span></span><span class=&quot;tag-chip&quot;>staging</span><span class=&quot;tag-chip&quot;>aws</span><span class=&quot;tag-chip&quot;>personal</span>">Copy markup</button>
+          </div>
+          <div class="why">Stackable filters without a modal. Active chip shows a dismiss glyph so the user can remove it without hunting for a clear button. Multiple chips compose naturally in a flex row.</div>
+          <div class="pbody">
+            <span class="tag-chip active">prod <span class="x">×</span></span>
+            <span class="tag-chip">staging</span>
+            <span class="tag-chip">aws</span>
+            <span class="tag-chip">personal</span>
+          </div>
+        </div>
+
+        <!-- §4 Cmd-K palette -->
+        <div class="doc-pattern">
+          <div class="ph">
+            <span class="pn">⌘K palette</span>
+            <button class="btn btn-ghost btn-sm" data-copy="<!-- cmd-k palette pattern --><div class=&quot;modal&quot; style=&quot;max-width:480px;margin:0 auto&quot;><div class=&quot;search-input&quot; style=&quot;border-radius:0;border-left:0;border-right:0;border-top:0&quot;><span class=&quot;magnifier&quot;>⌘</span><input type=&quot;text&quot; placeholder=&quot;Jump to…&quot; /></div></div>">Copy markup</button>
+          </div>
+          <div class="why">Keyboard-first navigation — dogfoods the ⌘K component. One keystroke surfaces any entry regardless of scroll position. Result rows use monospace for alignment consistency with the list view.</div>
+          <div class="pbody">
+            <div class="modal" style="max-width:480px;margin:0 auto">
+              <div class="search-input" style="border-radius:0;border-left:0;border-right:0;border-top:0;border-bottom:1px solid var(--border)">
+                <span class="magnifier">⌘</span>
+                <input type="text" placeholder="Jump to…" />
+              </div>
+              <div class="entry-row" style="border-bottom:1px solid var(--border-subtle)">
+                <span class="type-icon c-api">AK</span>
+                <span class="name">AWS prod key</span>
+                <span class="meta-line">api</span>
+                <span class="last-access">⏎</span>
+              </div>
+              <div class="entry-row" style="border-bottom:1px solid var(--border-subtle)">
+                <span class="type-icon c-ssh">SK</span>
+                <span class="name">deploy@vps</span>
+                <span class="meta-line">ssh</span>
+                <span class="last-access"></span>
+              </div>
+              <div class="entry-row" style="border-bottom:none">
+                <span class="type-icon c-server">SV</span>
+                <span class="name">Settings</span>
+                <span class="meta-line">nav</span>
+                <span class="last-access"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- §5 Empty states -->
+        <div class="doc-pattern">
+          <div class="ph">
+            <span class="pn">Empty states</span>
+            <button class="btn btn-ghost btn-sm" data-copy="<!-- empty state pattern --><div class=&quot;doc-empty&quot;><div class=&quot;gl&quot;>K</div><div class=&quot;et&quot;>No entries yet</div><div class=&quot;es&quot;>Add your first key, or paste many at once.</div><button class=&quot;btn btn-primary btn-sm&quot;>+ New entry</button></div>">Copy markup</button>
+          </div>
+          <div class="why">The empty state is a designed state, not an afterthought. The glyph block reuses the accent palette, the headline is monospace to match the list view, and the CTA is immediately actionable.</div>
+          <div class="pbody">
+            <div class="doc-empty">
+              <div class="gl">K</div>
+              <div class="et">No entries yet</div>
+              <div class="es">Add your first key, or paste many at once.</div>
+              <button class="btn btn-primary btn-sm">+ New entry</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="doc-prevnext">
+          <a href="/components/button.html">← Button</a>
+          <a href="/recipes/index.html">Recipes →</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="doc-rail-scrim"></div>
+</div>
+<script src="/assets/docs.js"></script>
+</body>
+</html>

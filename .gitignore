@@ -1,0 +1,7 @@
+# Vercel project link metadata (contains project/org IDs)
+.vercel
+
+# OS / editor cruft
+.DS_Store
+*.log
+node_modules

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="rust" data-density="comfortable">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>keeper-ui · the design system from keys-keeper</title>
+<meta name="description" content="A dark-mode-first, terminal-dense UI system you drop in. Tokens, components, patterns, recipes — copy-paste, no build." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/keeper-ui.css" />
+<link rel="stylesheet" href="/assets/docs.css" />
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('keeper-ui-prefs'))||{},d=document.documentElement;d.setAttribute('data-theme',p.theme||'dark');d.setAttribute('data-accent',p.accent||'rust');d.setAttribute('data-density',p.density||'comfortable');}catch(e){}})();</script>
+</head>
+<body>
+<div class="doc-app">
+  <header class="doc-topbar">
+    <button class="doc-burger" aria-label="Open navigation">☰</button>
+    <a class="doc-brand" href="/index.html"><span class="doc-glyph">K</span>keeper-ui<span class="ver">v0.4</span></a>
+    <div class="doc-spacer"></div>
+    <div class="doc-switch">
+      <div class="doc-seg" role="group" aria-label="Theme">
+        <button data-set-theme="dark" aria-pressed="true">Dark</button>
+        <button data-set-theme="light" aria-pressed="false">Light</button>
+      </div>
+      <div class="doc-accent-dots" role="group" aria-label="Accent variant">
+        <button data-set-accent="rust" style="background:#d97550" aria-pressed="true" aria-label="Rust"></button>
+        <button data-set-accent="teal" style="background:#44a8a0" aria-pressed="false" aria-label="Teal"></button>
+        <button data-set-accent="gold" style="background:#d9a850" aria-pressed="false" aria-label="Gold"></button>
+      </div>
+      <div class="doc-seg doc-density-seg" role="group" aria-label="Density">
+        <button data-set-density="compact" aria-pressed="false">Compact</button>
+        <button data-set-density="comfortable" aria-pressed="true">Comfort</button>
+        <button data-set-density="spacious" aria-pressed="false">Spacious</button>
+      </div>
+    </div>
+    <a class="doc-gh" href="https://github.com/kyzdes/keeper-ui" aria-label="GitHub repository">↗</a>
+  </header>
+  <div class="doc-body">
+    <nav class="doc-rail" aria-label="Documentation">
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Start</div>
+        <a class="doc-nav-item active" href="/index.html"><span class="nd"></span>Overview</a>
+        <a class="doc-nav-item" href="/get-started.html"><span class="nd"></span>Get started</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Foundations</div>
+        <a class="doc-nav-item" href="/foundations/colors.html"><span class="nd"></span>Colors</a>
+        <a class="doc-nav-item" href="/foundations/typography.html"><span class="nd"></span>Typography</a>
+        <a class="doc-nav-item" href="/foundations/spacing.html"><span class="nd"></span>Spacing &amp; Density</a>
+        <a class="doc-nav-item" href="/foundations/elevation.html"><span class="nd"></span>Elevation &amp; Radii</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Components</div>
+        <a class="doc-nav-item" href="/components/index.html"><span class="nd"></span>Gallery</a>
+        <a class="doc-nav-item" href="/components/button.html"><span class="nd"></span>Button</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Compose</div>
+        <a class="doc-nav-item" href="/patterns/index.html"><span class="nd"></span>Patterns</a>
+        <a class="doc-nav-item" href="/recipes/index.html"><span class="nd"></span>Recipes</a>
+      </div>
+    </nav>
+    <main class="doc-main">
+      <div class="doc-content wide">
+        <div class="doc-eyebrow">keeper-ui · v0.4 · the design system from keys-keeper</div>
+        <h1 class="doc-h1 display">A dark-mode-first, terminal-dense UI you drop in.</h1>
+        <p class="doc-lead">Skip a day of deriving tokens and typography. Copy a working component or token straight into your project — and never fall into generic SaaS-fluff. Tokens → components → patterns → recipes, all dogfooding the CSS they document.</p>
+
+        <div class="doc-hero-strip">
+          <button class="btn btn-primary">+ New entry</button>
+          <button class="btn">Filter</button>
+          <button class="btn btn-ghost">Ghost</button>
+          <button class="btn btn-danger btn-sm">Delete</button>
+          <span class="tag-chip active">api</span>
+          <span class="tag-chip">prod</span>
+          <span class="badge badge-success">active</span>
+          <span class="badge badge-muted">archived</span>
+          <span class="cmdk-trigger">⌕&nbsp; Search <span class="kbd">⌘K</span></span>
+        </div>
+
+        <div class="doc-h2">Explore the system</div>
+        <div class="doc-cards">
+          <a class="doc-card" href="/foundations/colors.html">
+            <div class="ct"><span class="cn" style="background:var(--accent)"></span>Foundations</div>
+            <div class="cd">Color, typography, spacing &amp; density, elevation &amp; radii — every token, click-to-copy as <code>var()</code> or hex.</div>
+          </a>
+          <a class="doc-card" href="/components/index.html">
+            <div class="ct"><span class="cn" style="background:var(--type-server)"></span>Components</div>
+            <div class="cd">Ten dense components — button, input, badge, entry-row, type-tabs, cmd-k, modal — live preview + copy-paste code.</div>
+          </a>
+          <a class="doc-card" href="/patterns/index.html">
+            <div class="ct"><span class="cn" style="background:var(--type-domain)"></span>Patterns</div>
+            <div class="cd">Composed recipes — dense list views, type-grouped sections, tag-rail filters, cmd-k palette, empty states.</div>
+          </a>
+          <a class="doc-card" href="/recipes/index.html">
+            <div class="ct"><span class="cn" style="background:var(--success)"></span>Recipes</div>
+            <div class="cd">Whole-page layout templates — an admin panel and a landing, copied as one whole page or forked as a repo.</div>
+          </a>
+        </div>
+
+        <div style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="/get-started.html">Get started →</a>
+          <a class="btn" href="/foundations/colors.html">Browse tokens</a>
+        </div>
+
+        <div class="doc-callout">Everything you see on this page renders from the same <strong>keeper-ui.css</strong> it documents — the docs site is its own demo. Toggle <strong>theme</strong>, <strong>accent</strong>, and <strong>density</strong> in the top bar; the whole site responds live.</div>
+      </div>
+    </main>
+  </div>
+  <div class="doc-rail-scrim"></div>
+</div>
+<script src="/assets/docs.js"></script>
+</body>
+</html>

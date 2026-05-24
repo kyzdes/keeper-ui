@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="rust" data-density="comfortable">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Typography · keeper-ui</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/keeper-ui.css" />
+<link rel="stylesheet" href="/assets/docs.css" />
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('keeper-ui-prefs'))||{},d=document.documentElement;d.setAttribute('data-theme',p.theme||'dark');d.setAttribute('data-accent',p.accent||'rust');d.setAttribute('data-density',p.density||'comfortable');}catch(e){}})();</script>
+</head>
+<body>
+<div class="doc-app">
+  <header class="doc-topbar">
+    <button class="doc-burger" aria-label="Open navigation">☰</button>
+    <a class="doc-brand" href="/index.html"><span class="doc-glyph">K</span>keeper-ui<span class="ver">v0.4</span></a>
+    <div class="doc-spacer"></div>
+    <div class="doc-switch">
+      <div class="doc-seg" role="group" aria-label="Theme">
+        <button data-set-theme="dark" aria-pressed="true">Dark</button>
+        <button data-set-theme="light" aria-pressed="false">Light</button>
+      </div>
+      <div class="doc-accent-dots" role="group" aria-label="Accent variant">
+        <button data-set-accent="rust" style="background:#d97550" aria-pressed="true" aria-label="Rust"></button>
+        <button data-set-accent="teal" style="background:#44a8a0" aria-pressed="false" aria-label="Teal"></button>
+        <button data-set-accent="gold" style="background:#d9a850" aria-pressed="false" aria-label="Gold"></button>
+      </div>
+      <div class="doc-seg doc-density-seg" role="group" aria-label="Density">
+        <button data-set-density="compact" aria-pressed="false">Compact</button>
+        <button data-set-density="comfortable" aria-pressed="true">Comfort</button>
+        <button data-set-density="spacious" aria-pressed="false">Spacious</button>
+      </div>
+    </div>
+    <a class="doc-gh" href="https://github.com/kyzdes/keeper-ui" aria-label="GitHub repository">↗</a>
+  </header>
+  <div class="doc-body">
+    <nav class="doc-rail" aria-label="Documentation">
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Start</div>
+        <a class="doc-nav-item" href="/index.html"><span class="nd"></span>Overview</a>
+        <a class="doc-nav-item" href="/get-started.html"><span class="nd"></span>Get started</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Foundations</div>
+        <a class="doc-nav-item" href="/foundations/colors.html"><span class="nd"></span>Colors</a>
+        <a class="doc-nav-item active" href="/foundations/typography.html"><span class="nd"></span>Typography</a>
+        <a class="doc-nav-item" href="/foundations/spacing.html"><span class="nd"></span>Spacing &amp; Density</a>
+        <a class="doc-nav-item" href="/foundations/elevation.html"><span class="nd"></span>Elevation &amp; Radii</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Components</div>
+        <a class="doc-nav-item" href="/components/index.html"><span class="nd"></span>Gallery</a>
+        <a class="doc-nav-item" href="/components/button.html"><span class="nd"></span>Button</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Compose</div>
+        <a class="doc-nav-item" href="/patterns/index.html"><span class="nd"></span>Patterns</a>
+        <a class="doc-nav-item" href="/recipes/index.html"><span class="nd"></span>Recipes</a>
+      </div>
+    </nav>
+    <main class="doc-main">
+      <div class="doc-content">
+        <div class="doc-eyebrow">Foundations</div>
+        <h1 class="doc-h1">Typography</h1>
+        <p class="doc-lead">Two families: Inter for UI body copy and JetBrains Mono for all code, data, labels, and monospaced output. Both are loaded with optical-size features — <code>font-feature-settings: "ss01", "cv02", "cv11"</code> — giving cleaner lowercase <code>a</code>, <code>l</code>, and <code>6/9</code> glyphs at small sizes.</p>
+
+        <!-- §1 Inter -->
+        <div class="doc-h2">Inter — UI body</div>
+        <p class="doc-note">Used for all prose, labels, and body copy via <code>var(--font-sans)</code>. Inter ships as a variable font — the weights below are discrete stops that match the loaded axis range.</p>
+        <div class="doc-specimen-big" style="margin: 18px 0 22px; line-height: 1.15;">The quick brown fox jumps over 0123456789</div>
+        <table class="doc-tbl" style="margin-bottom: 6px;">
+          <thead>
+            <tr>
+              <th>Specimen</th>
+              <th>Weight</th>
+              <th>Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span style="font-family:var(--font-sans);font-weight:400;font-size:15px;color:var(--text);">The quick brown fox — Regular</span></td>
+              <td>400</td>
+              <td>Body, descriptions, prose</td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-sans);font-weight:450;font-size:15px;color:var(--text);">The quick brown fox — Book</span></td>
+              <td>450</td>
+              <td>Secondary labels, sidebar text</td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-sans);font-weight:500;font-size:15px;color:var(--text);">The quick brown fox — Medium</span></td>
+              <td>500</td>
+              <td>Nav items, table cells, badges</td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-sans);font-weight:600;font-size:15px;color:var(--text);">The quick brown fox — SemiBold</span></td>
+              <td>600</td>
+              <td>Headings, emphasized labels</td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-sans);font-weight:700;font-size:15px;color:var(--text);">The quick brown fox — Bold</span></td>
+              <td>700</td>
+              <td>Display text, marketing copy</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- §2 JetBrains Mono -->
+        <div class="doc-h2">JetBrains Mono — code &amp; data</div>
+        <p class="doc-note">Used for all code, tokens, keys, IDs, timestamps, and CLI output via <code>var(--font-mono)</code>. The <code>.mono</code> utility class applies the font plus the feature set and letter-spacing in one shot.</p>
+        <div style="padding: 18px 0 8px;">
+          <span class="mono" style="font-size:22px;color:var(--text);">const accent = "#d97550";</span>
+        </div>
+        <div style="padding: 0 0 20px;">
+          <span class="mono" style="font-size:22px;color:var(--text-3);">ssh-ed25519 AAAA...xKyz <span style="color:var(--accent);">kyzdes@host</span></span>
+        </div>
+        <div class="doc-callout">
+          <strong>.mono</strong> sets <code>font-family: var(--font-mono)</code>, <code>font-feature-settings: "ss01", "cv02", "cv11"</code>, and <code>letter-spacing: -0.01em</code>. The <code>cv02</code> alternate gives a double-storey <code>a</code>; <code>cv11</code> disambiguates <code>l</code> with a serif foot. Use it on any element that renders an identifier, key value, or terminal string.
+        </div>
+
+        <!-- §3 Type scale -->
+        <div class="doc-h2">Type scale</div>
+        <p class="doc-note">Reference sizes. All values are raw CSS — no clamp() magic. Density (<code>--dm</code>) affects padding but not the type scale itself.</p>
+        <table class="doc-tbl">
+          <thead>
+            <tr>
+              <th>Specimen</th>
+              <th>Token / class</th>
+              <th>Size</th>
+              <th>Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span style="font-family:var(--font-sans);font-size:40px;font-weight:600;letter-spacing:-0.02em;line-height:1.1;color:var(--text);display:block;">Display</span></td>
+              <td><code>.doc-h1.display</code></td>
+              <td>40px</td>
+              <td>Landing hero, overview page H1</td>
+            </tr>
+            <tr>
+              <td><span class="mono" style="font-size:28px;font-weight:600;letter-spacing:-0.01em;color:var(--text);display:block;">H1 heading</span></td>
+              <td><code>.doc-h1</code></td>
+              <td>28px</td>
+              <td>Page title (mono, doc pages)</td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-sans);font-size:15px;color:var(--text);display:block;">Body copy at default size</span></td>
+              <td><code>body / --font-sans</code></td>
+              <td>15px</td>
+              <td>All prose, descriptions, lead copy</td>
+            </tr>
+            <tr>
+              <td><span style="font-family:var(--font-sans);font-size:12.5px;color:var(--text-2);display:block;">Small — secondary metadata</span></td>
+              <td><code>.doc-note / .gd</code></td>
+              <td>12.5px</td>
+              <td>Notes, gallery captions, hints</td>
+            </tr>
+            <tr>
+              <td><span class="mono" style="font-size:13px;color:var(--text);display:block;">mono · 0xdeadbeef · api_key_prod</span></td>
+              <td><code>.mono / var(--font-mono)</code></td>
+              <td>13px</td>
+              <td>Code snippets, key values, IDs</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- §4 Font stacks -->
+        <div class="doc-h2">Font stacks</div>
+        <p class="doc-note">Declared in <code>keeper-ui.css</code> under <code>:root</code>. Reference these tokens everywhere — never hardcode a font-family string in your components.</p>
+        <div class="doc-code">
+          <div class="doc-code-bar">
+            <button class="btn btn-ghost btn-sm doc-copy">Copy</button>
+          </div>
+          <pre>--font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;</pre>
+        </div>
+        <p class="doc-note">Both families are preloaded via Google Fonts with <code>display=swap</code> so the fallback stack is visible immediately on first paint. The system fallbacks (<code>-apple-system</code>, <code>ui-monospace</code>) are chosen to match the optical weight of Inter and JetBrains Mono respectively — no layout shift once the webfonts arrive.</p>
+
+        <div class="doc-prevnext">
+          <a href="/foundations/colors.html">← Colors</a>
+          <a href="/foundations/spacing.html">Spacing &amp; Density →</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="doc-rail-scrim"></div>
+</div>
+<script src="/assets/docs.js"></script>
+</body>
+</html>

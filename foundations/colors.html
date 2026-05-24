@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="rust" data-density="comfortable">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Colors · keeper-ui</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/keeper-ui.css" />
+<link rel="stylesheet" href="/assets/docs.css" />
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('keeper-ui-prefs'))||{},d=document.documentElement;d.setAttribute('data-theme',p.theme||'dark');d.setAttribute('data-accent',p.accent||'rust');d.setAttribute('data-density',p.density||'comfortable');}catch(e){}})();</script>
+</head>
+<body>
+<div class="doc-app">
+  <header class="doc-topbar">
+    <button class="doc-burger" aria-label="Open navigation">☰</button>
+    <a class="doc-brand" href="/index.html"><span class="doc-glyph">K</span>keeper-ui<span class="ver">v0.4</span></a>
+    <div class="doc-spacer"></div>
+    <div class="doc-switch">
+      <div class="doc-seg" role="group" aria-label="Theme">
+        <button data-set-theme="dark" aria-pressed="true">Dark</button>
+        <button data-set-theme="light" aria-pressed="false">Light</button>
+      </div>
+      <div class="doc-accent-dots" role="group" aria-label="Accent variant">
+        <button data-set-accent="rust" style="background:#d97550" aria-pressed="true" aria-label="Rust"></button>
+        <button data-set-accent="teal" style="background:#44a8a0" aria-pressed="false" aria-label="Teal"></button>
+        <button data-set-accent="gold" style="background:#d9a850" aria-pressed="false" aria-label="Gold"></button>
+      </div>
+      <div class="doc-seg doc-density-seg" role="group" aria-label="Density">
+        <button data-set-density="compact" aria-pressed="false">Compact</button>
+        <button data-set-density="comfortable" aria-pressed="true">Comfort</button>
+        <button data-set-density="spacious" aria-pressed="false">Spacious</button>
+      </div>
+    </div>
+    <a class="doc-gh" href="https://github.com/kyzdes/keeper-ui" aria-label="GitHub repository">↗</a>
+  </header>
+  <div class="doc-body">
+    <nav class="doc-rail" aria-label="Documentation">
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Start</div>
+        <a class="doc-nav-item" href="/index.html"><span class="nd"></span>Overview</a>
+        <a class="doc-nav-item" href="/get-started.html"><span class="nd"></span>Get started</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Foundations</div>
+        <a class="doc-nav-item active" href="/foundations/colors.html"><span class="nd"></span>Colors</a>
+        <a class="doc-nav-item" href="/foundations/typography.html"><span class="nd"></span>Typography</a>
+        <a class="doc-nav-item" href="/foundations/spacing.html"><span class="nd"></span>Spacing &amp; Density</a>
+        <a class="doc-nav-item" href="/foundations/elevation.html"><span class="nd"></span>Elevation &amp; Radii</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Components</div>
+        <a class="doc-nav-item" href="/components/index.html"><span class="nd"></span>Gallery</a>
+        <a class="doc-nav-item" href="/components/button.html"><span class="nd"></span>Button</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Compose</div>
+        <a class="doc-nav-item" href="/patterns/index.html"><span class="nd"></span>Patterns</a>
+        <a class="doc-nav-item" href="/recipes/index.html"><span class="nd"></span>Recipes</a>
+      </div>
+    </nav>
+    <main class="doc-main">
+      <div class="doc-content">
+        <div class="doc-eyebrow">Foundations</div>
+        <h1 class="doc-h1">Colors</h1>
+        <p class="doc-lead">Every token, click-to-copy as a <code>var(--…)</code> reference. The accent group recolors live with the top-bar accent toggle (rust / teal / gold). Body text holds ≥4.5:1 on surface; large text ≥3:1 — WCAG&nbsp;AA.</p>
+
+        <div class="doc-h2">Surface</div>
+        <div class="doc-swatch-grid">
+          <button class="doc-swatch" data-copy="var(--bg)"><span class="chip" style="background:var(--bg)"></span><span class="sw-meta"><span class="sw-var">--bg</span><span class="sw-hex">#0a0b0c</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--bg-elevated)"><span class="chip" style="background:var(--bg-elevated)"></span><span class="sw-meta"><span class="sw-var">--bg-elevated</span><span class="sw-hex">#0e1011</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--surface)"><span class="chip" style="background:var(--surface)"></span><span class="sw-meta"><span class="sw-var">--surface</span><span class="sw-hex">#131517</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--surface-2)"><span class="chip" style="background:var(--surface-2)"></span><span class="sw-meta"><span class="sw-var">--surface-2</span><span class="sw-hex">#181b1e</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--surface-hover)"><span class="chip" style="background:var(--surface-hover)"></span><span class="sw-meta"><span class="sw-var">--surface-hover</span><span class="sw-hex">#1f2327</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--border)"><span class="chip" style="background:var(--border)"></span><span class="sw-meta"><span class="sw-var">--border</span><span class="sw-hex">#24282d</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--border-subtle)"><span class="chip" style="background:var(--border-subtle)"></span><span class="sw-meta"><span class="sw-var">--border-subtle</span><span class="sw-hex">#1c1f23</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--border-strong)"><span class="chip" style="background:var(--border-strong)"></span><span class="sw-meta"><span class="sw-var">--border-strong</span><span class="sw-hex">#2f343a</span><span class="sw-copy">click → copy var()</span></span></button>
+        </div>
+
+        <div class="doc-h2">Text ramp</div>
+        <div class="doc-swatch-grid">
+          <button class="doc-swatch" data-copy="var(--text)"><span class="chip" style="background:var(--text)"></span><span class="sw-meta"><span class="sw-var">--text</span><span class="sw-hex">#e8e9eb · body</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--text-2)"><span class="chip" style="background:var(--text-2)"></span><span class="sw-meta"><span class="sw-var">--text-2</span><span class="sw-hex">#a3a8af · secondary</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--text-3)"><span class="chip" style="background:var(--text-3)"></span><span class="sw-meta"><span class="sw-var">--text-3</span><span class="sw-hex">#6c7178 · muted</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--text-4)"><span class="chip" style="background:var(--text-4)"></span><span class="sw-meta"><span class="sw-var">--text-4</span><span class="sw-hex">#44484e · faint</span><span class="sw-copy">click → copy var()</span></span></button>
+        </div>
+
+        <div class="doc-h2">Accent <span style="color:var(--text-3); text-transform:none; letter-spacing:0; font-weight:400;">— recolors with the toggle</span></div>
+        <div class="doc-swatch-grid">
+          <button class="doc-swatch" data-copy="var(--accent)"><span class="chip" style="background:var(--accent)"></span><span class="sw-meta"><span class="sw-var">--accent</span><span class="sw-hex">rust #d97550 · default</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--accent-soft)"><span class="chip" style="background:var(--accent-soft)"></span><span class="sw-meta"><span class="sw-var">--accent-soft</span><span class="sw-hex">12% tint</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--accent-line)"><span class="chip" style="background:var(--accent-line)"></span><span class="sw-meta"><span class="sw-var">--accent-line</span><span class="sw-hex">35% line</span><span class="sw-copy">click → copy var()</span></span></button>
+        </div>
+
+        <div class="doc-h2">Semantic</div>
+        <div class="doc-swatch-grid">
+          <button class="doc-swatch" data-copy="var(--success)"><span class="chip" style="background:var(--success)"></span><span class="sw-meta"><span class="sw-var">--success</span><span class="sw-hex">#6fb37a</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--danger)"><span class="chip" style="background:var(--danger)"></span><span class="sw-meta"><span class="sw-var">--danger</span><span class="sw-hex">#d96565</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--warning)"><span class="chip" style="background:var(--warning)"></span><span class="sw-meta"><span class="sw-var">--warning</span><span class="sw-hex">#d9a850</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--info)"><span class="chip" style="background:var(--info)"></span><span class="sw-meta"><span class="sw-var">--info</span><span class="sw-hex">#6695d9</span><span class="sw-copy">click → copy var()</span></span></button>
+        </div>
+
+        <div class="doc-h2">Categorical palette</div>
+        <p class="doc-note">Five distinct hues for any type / tag / category system. keys-keeper maps them to <code>api · ssh · server · domain · note</code> — that's the illustrative example, not the definition. Reuse them for whatever categories your product has.</p>
+        <div class="doc-swatch-grid">
+          <button class="doc-swatch" data-copy="var(--type-api)"><span class="chip" style="background:var(--type-api)"></span><span class="sw-meta"><span class="sw-var">--type-api</span><span class="sw-hex">#d9a850 · e.g. api</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--type-ssh)"><span class="chip" style="background:var(--type-ssh)"></span><span class="sw-meta"><span class="sw-var">--type-ssh</span><span class="sw-hex">#6fb37a · e.g. ssh</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--type-server)"><span class="chip" style="background:var(--type-server)"></span><span class="sw-meta"><span class="sw-var">--type-server</span><span class="sw-hex">#6695d9 · e.g. server</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--type-domain)"><span class="chip" style="background:var(--type-domain)"></span><span class="sw-meta"><span class="sw-var">--type-domain</span><span class="sw-hex">#b773d9 · e.g. domain</span><span class="sw-copy">click → copy var()</span></span></button>
+          <button class="doc-swatch" data-copy="var(--type-note)"><span class="chip" style="background:var(--type-note)"></span><span class="sw-meta"><span class="sw-var">--type-note</span><span class="sw-hex">#8d92a0 · e.g. note</span><span class="sw-copy">click → copy var()</span></span></button>
+        </div>
+
+        <div class="doc-callout">Prefer <code>var(--…)</code> over raw hex so theme + accent toggles keep working. Click any swatch to copy its reference.</div>
+
+        <div class="doc-prevnext">
+          <a href="/get-started.html">← Get started</a>
+          <a href="/foundations/typography.html">Typography →</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="doc-rail-scrim"></div>
+</div>
+<script src="/assets/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="rust" data-density="comfortable">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Components · keeper-ui</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/keeper-ui.css" />
+<link rel="stylesheet" href="/assets/docs.css" />
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('keeper-ui-prefs'))||{},d=document.documentElement;d.setAttribute('data-theme',p.theme||'dark');d.setAttribute('data-accent',p.accent||'rust');d.setAttribute('data-density',p.density||'comfortable');}catch(e){}})();</script>
+</head>
+<body>
+<div class="doc-app">
+  <header class="doc-topbar">
+    <button class="doc-burger" aria-label="Open navigation">☰</button>
+    <a class="doc-brand" href="/index.html"><span class="doc-glyph">K</span>keeper-ui<span class="ver">v0.4</span></a>
+    <div class="doc-spacer"></div>
+    <div class="doc-switch">
+      <div class="doc-seg" role="group" aria-label="Theme">
+        <button data-set-theme="dark" aria-pressed="true">Dark</button>
+        <button data-set-theme="light" aria-pressed="false">Light</button>
+      </div>
+      <div class="doc-accent-dots" role="group" aria-label="Accent variant">
+        <button data-set-accent="rust" style="background:#d97550" aria-pressed="true" aria-label="Rust"></button>
+        <button data-set-accent="teal" style="background:#44a8a0" aria-pressed="false" aria-label="Teal"></button>
+        <button data-set-accent="gold" style="background:#d9a850" aria-pressed="false" aria-label="Gold"></button>
+      </div>
+      <div class="doc-seg doc-density-seg" role="group" aria-label="Density">
+        <button data-set-density="compact" aria-pressed="false">Compact</button>
+        <button data-set-density="comfortable" aria-pressed="true">Comfort</button>
+        <button data-set-density="spacious" aria-pressed="false">Spacious</button>
+      </div>
+    </div>
+    <a class="doc-gh" href="https://github.com/kyzdes/keeper-ui" aria-label="GitHub repository">↗</a>
+  </header>
+  <div class="doc-body">
+    <nav class="doc-rail" aria-label="Documentation">
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Start</div>
+        <a class="doc-nav-item" href="/index.html"><span class="nd"></span>Overview</a>
+        <a class="doc-nav-item" href="/get-started.html"><span class="nd"></span>Get started</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Foundations</div>
+        <a class="doc-nav-item" href="/foundations/colors.html"><span class="nd"></span>Colors</a>
+        <a class="doc-nav-item" href="/foundations/typography.html"><span class="nd"></span>Typography</a>
+        <a class="doc-nav-item" href="/foundations/spacing.html"><span class="nd"></span>Spacing &amp; Density</a>
+        <a class="doc-nav-item" href="/foundations/elevation.html"><span class="nd"></span>Elevation &amp; Radii</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Components</div>
+        <a class="doc-nav-item active" href="/components/index.html"><span class="nd"></span>Gallery</a>
+        <a class="doc-nav-item" href="/components/button.html"><span class="nd"></span>Button</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Compose</div>
+        <a class="doc-nav-item" href="/patterns/index.html"><span class="nd"></span>Patterns</a>
+        <a class="doc-nav-item" href="/recipes/index.html"><span class="nd"></span>Recipes</a>
+      </div>
+    </nav>
+    <main class="doc-main">
+      <div class="doc-content wide">
+        <div class="doc-eyebrow">Components</div>
+        <h1 class="doc-h1">Components</h1>
+        <p class="doc-lead">Every UI primitive in keeper-ui — live renders, tokens, and code. All components are built on the same dark-first token layer and respond to the theme, accent, and density toggles above.</p>
+
+        <div class="doc-gallery">
+
+          <!-- 1. Button -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <button class="btn btn-primary btn-sm">Save</button>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Button</div>
+              <div class="gd">primary / ghost / danger / sm</div>
+            </div>
+          </a>
+
+          <!-- 2. Input / search -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="search-input" style="font-size:12px"><span class="magnifier">⌕</span><span>search…</span></span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Input / search</div>
+              <div class="gd">text field + magnifier</div>
+            </div>
+          </a>
+
+          <!-- 3. Badge -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="badge badge-success">active</span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Badge</div>
+              <div class="gd">status pill</div>
+            </div>
+          </a>
+
+          <!-- 4. Tag-chip -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="tag-chip active">api</span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Tag-chip</div>
+              <div class="gd">filter / label chip</div>
+            </div>
+          </a>
+
+          <!-- 5. Entry-row -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="type-icon c-server" style="display:inline-flex">SV</span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Entry-row</div>
+              <div class="gd">icon · name · meta</div>
+            </div>
+          </a>
+
+          <!-- 6. Type-tabs -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="mono" style="font-size:11px;color:var(--text-3)">api · ssh · all</span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Type-tabs</div>
+              <div class="gd">sticky type filter</div>
+            </div>
+          </a>
+
+          <!-- 7. Cmd-K -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="cmdk-trigger" style="font-size:11px">⌕ <span class="kbd">⌘K</span></span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Cmd-K</div>
+              <div class="gd">command palette</div>
+            </div>
+          </a>
+
+          <!-- 8. Kbd -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="kbd">⌘K</span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Kbd</div>
+              <div class="gd">keycap chip</div>
+            </div>
+          </a>
+
+          <!-- 9. Modal -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="mono" style="font-size:11px;color:var(--text-3)">overlay + footer</span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Modal</div>
+              <div class="gd">dialog shell</div>
+            </div>
+          </a>
+
+          <!-- 10. Table head -->
+          <a class="doc-gc" href="/components/button.html">
+            <div class="thumb">
+              <span class="mono" style="font-size:10px;color:var(--text-4);letter-spacing:0.1em">NAME · TYPE · USED</span>
+            </div>
+            <div class="gmeta">
+              <div class="gn">Table head</div>
+              <div class="gd">sticky mono columns</div>
+            </div>
+          </a>
+
+        </div>
+
+        <div class="doc-prevnext">
+          <a href="/foundations/elevation.html">← Elevation &amp; Radii</a>
+          <a href="/components/button.html">Button →</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="doc-rail-scrim"></div>
+</div>
+<script src="/assets/docs.js"></script>
+</body>
+</html>

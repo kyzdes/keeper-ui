@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="rust" data-density="comfortable">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Button · keeper-ui</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/keeper-ui.css" />
+<link rel="stylesheet" href="/assets/docs.css" />
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('keeper-ui-prefs'))||{},d=document.documentElement;d.setAttribute('data-theme',p.theme||'dark');d.setAttribute('data-accent',p.accent||'rust');d.setAttribute('data-density',p.density||'comfortable');}catch(e){}})();</script>
+</head>
+<body>
+<div class="doc-app">
+  <header class="doc-topbar">
+    <button class="doc-burger" aria-label="Open navigation">☰</button>
+    <a class="doc-brand" href="/index.html"><span class="doc-glyph">K</span>keeper-ui<span class="ver">v0.4</span></a>
+    <div class="doc-spacer"></div>
+    <div class="doc-switch">
+      <div class="doc-seg" role="group" aria-label="Theme">
+        <button data-set-theme="dark" aria-pressed="true">Dark</button>
+        <button data-set-theme="light" aria-pressed="false">Light</button>
+      </div>
+      <div class="doc-accent-dots" role="group" aria-label="Accent variant">
+        <button data-set-accent="rust" style="background:#d97550" aria-pressed="true" aria-label="Rust"></button>
+        <button data-set-accent="teal" style="background:#44a8a0" aria-pressed="false" aria-label="Teal"></button>
+        <button data-set-accent="gold" style="background:#d9a850" aria-pressed="false" aria-label="Gold"></button>
+      </div>
+      <div class="doc-seg doc-density-seg" role="group" aria-label="Density">
+        <button data-set-density="compact" aria-pressed="false">Compact</button>
+        <button data-set-density="comfortable" aria-pressed="true">Comfort</button>
+        <button data-set-density="spacious" aria-pressed="false">Spacious</button>
+      </div>
+    </div>
+    <a class="doc-gh" href="https://github.com/kyzdes/keeper-ui" aria-label="GitHub repository">↗</a>
+  </header>
+  <div class="doc-body">
+    <nav class="doc-rail" aria-label="Documentation">
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Start</div>
+        <a class="doc-nav-item" href="/index.html"><span class="nd"></span>Overview</a>
+        <a class="doc-nav-item" href="/get-started.html"><span class="nd"></span>Get started</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Foundations</div>
+        <a class="doc-nav-item" href="/foundations/colors.html"><span class="nd"></span>Colors</a>
+        <a class="doc-nav-item" href="/foundations/typography.html"><span class="nd"></span>Typography</a>
+        <a class="doc-nav-item" href="/foundations/spacing.html"><span class="nd"></span>Spacing &amp; Density</a>
+        <a class="doc-nav-item" href="/foundations/elevation.html"><span class="nd"></span>Elevation &amp; Radii</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Components</div>
+        <a class="doc-nav-item" href="/components/index.html"><span class="nd"></span>Gallery</a>
+        <a class="doc-nav-item active" href="/components/button.html"><span class="nd"></span>Button</a>
+      </div>
+      <div class="doc-nav-group">
+        <div class="doc-nav-label">Compose</div>
+        <a class="doc-nav-item" href="/patterns/index.html"><span class="nd"></span>Patterns</a>
+        <a class="doc-nav-item" href="/recipes/index.html"><span class="nd"></span>Recipes</a>
+      </div>
+    </nav>
+    <main class="doc-main">
+      <div class="doc-content wide">
+        <div class="doc-eyebrow">Components</div>
+        <h1 class="doc-h1">Button</h1>
+        <p class="doc-lead">Primary action trigger. Variants — <code>primary</code> · <code>ghost</code> · <code>danger</code> · <code>sm</code>. Built on <code>--accent</code>, <code>--surface</code>, <code>--border</code>; the label is JetBrains&nbsp;Mono.</p>
+
+        <div class="doc-split">
+          <div class="doc-split-left">
+            <div class="doc-h2" style="margin-top:0">Preview</div>
+            <div class="doc-preview">
+              <button class="btn btn-primary">Save entry</button>
+              <button class="btn">Filter</button>
+              <button class="btn btn-ghost">Cancel</button>
+              <button class="btn btn-danger">Delete</button>
+              <button class="btn btn-primary btn-sm">Small</button>
+            </div>
+
+            <div class="doc-h2">States</div>
+            <div class="doc-states">
+              <div class="doc-state"><button class="btn btn-primary">Save</button><span class="lbl">default</span></div>
+              <div class="doc-state"><button class="btn btn-primary" style="filter:brightness(1.07)">Save</button><span class="lbl">hover</span></div>
+              <div class="doc-state"><button class="btn btn-primary" style="filter:brightness(0.94)">Save</button><span class="lbl">active</span></div>
+              <div class="doc-state"><button class="btn btn-primary" disabled>Save</button><span class="lbl">disabled</span></div>
+              <div class="doc-state"><button class="btn btn-danger">Delete</button><span class="lbl">danger</span></div>
+            </div>
+
+            <div class="doc-h2">Uses these tokens</div>
+            <table class="doc-tbl">
+              <thead><tr><th></th><th>token</th><th>role</th></tr></thead>
+              <tbody>
+                <tr><td><span class="cdot" style="background:var(--accent)"></span></td><td>--accent</td><td>primary fill</td></tr>
+                <tr><td><span class="cdot" style="background:var(--surface)"></span></td><td>--surface</td><td>default fill</td></tr>
+                <tr><td><span class="cdot" style="background:var(--border)"></span></td><td>--border</td><td>outline</td></tr>
+                <tr><td><span class="cdot" style="background:var(--danger)"></span></td><td>--danger</td><td>danger outline/fill</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="doc-split-right">
+            <div class="doc-h2" style="margin-top:0">Code</div>
+            <div class="doc-code">
+              <div class="doc-code-bar">
+                <button class="doc-fw" data-fw="html" aria-pressed="true">HTML</button>
+                <button class="doc-fw" data-fw="react" aria-pressed="false">React<span class="port">port</span></button>
+                <button class="doc-fw" data-fw="vue" aria-pressed="false">Vue<span class="port">port</span></button>
+                <button class="btn btn-ghost btn-sm doc-copy">Copy</button>
+              </div>
+              <div class="doc-code-panel on" data-fw-panel="html"><pre>&lt;<span class="tok-k">button</span> <span class="tok-a">class</span>=<span class="tok-s">"btn btn-primary"</span>&gt;
+  Save entry
+&lt;/<span class="tok-k">button</span>&gt;
+
+&lt;<span class="tok-k">button</span> <span class="tok-a">class</span>=<span class="tok-s">"btn btn-ghost"</span>&gt;Cancel&lt;/<span class="tok-k">button</span>&gt;
+&lt;<span class="tok-k">button</span> <span class="tok-a">class</span>=<span class="tok-s">"btn btn-danger"</span>&gt;Delete&lt;/<span class="tok-k">button</span>&gt;</pre></div>
+              <div class="doc-code-panel" data-fw-panel="react"><pre><span class="tok-k">export const</span> Button = ({ variant = <span class="tok-s">'primary'</span>, ...p }) =&gt;
+  &lt;<span class="tok-k">button</span> className={<span class="tok-s">`btn btn-${variant}`</span>} {...p} /&gt;;
+
+<span class="tok-c">// &lt;Button&gt;Save entry&lt;/Button&gt;</span></pre></div>
+              <div class="doc-code-panel" data-fw-panel="vue"><pre>&lt;<span class="tok-k">template</span>&gt;
+  &lt;<span class="tok-k">button</span> :<span class="tok-a">class</span>=<span class="tok-s">`btn btn-${variant}`</span>&gt;
+    &lt;<span class="tok-k">slot</span>/&gt;
+  &lt;/<span class="tok-k">button</span>&gt;
+&lt;/<span class="tok-k">template</span>&gt;</pre></div>
+            </div>
+            <div class="doc-manual-hint"><span class="d"></span>Clipboard blocked (e.g. <code>file://</code>) — press <span class="kbd" style="margin:0 4px">⌘C</span> to copy the selection.</div>
+            <div class="doc-note">HTML is the source of truth; React / Vue are community-style ports.</div>
+          </div>
+        </div>
+
+        <div class="doc-prevnext">
+          <a href="/components/index.html">← Gallery</a>
+          <a href="/patterns/index.html">Patterns →</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="doc-rail-scrim"></div>
+</div>
+<script src="/assets/docs.js"></script>
+</body>
+</html>
